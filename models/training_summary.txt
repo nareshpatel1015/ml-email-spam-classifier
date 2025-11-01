@@ -1,0 +1,16 @@
+EMAIL SPAM CLASSIFIER - TRAINING SUMMARY
+================================================================================
+
+Recommended Model: Random Forest
+Cross-Validation F1: 0.9453 ± 0.0065
+Test F1-Score: 0.9263
+Test Accuracy: 0.9812
+
+              precision    recall  f1-score   support
+
+         ham       0.98      1.00      0.99       966
+        spam       0.97      0.89      0.93       149
+
+    accuracy                           0.98      1115
+   macro avg       0.98      0.94      0.96      1115
+weighted avg       0.98      0.98      0.98      1115

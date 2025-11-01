@@ -1,0 +1,58 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+ml-email-spam-filter-venv/
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment variables
+.env
+.env.local
+
+# OS files (macOS)
+.DS_Store
+.DS_Store?
+._*
+
+# OS files (Windows)
+Thumbs.db
+Desktop.ini
+
+# Testing (if using pytest)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Processed data files (can be regenerated)
+data/processed/*.csv
+data/processed/*.pkl
+
+# Trained model files (can be regenerated)
+models/*.pkl
+
+# Keep result files (small, show analysis)
+!models/*.csv
+!models/*.txt
