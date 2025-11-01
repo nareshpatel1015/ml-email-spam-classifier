@@ -46,6 +46,9 @@ htmlcov/
 *.temp
 *~
 
+# Development/exploration test scripts (not unit tests)
+test_*.py
+
 # Processed data files (can be regenerated)
 data/processed/*.csv
 data/processed/*.pkl
